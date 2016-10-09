@@ -1,10 +1,11 @@
 # Welcome to the ansible-tutorials wiki!
 
-The following Topics are covered
 
-## Ansible Basic -Example with Apache
-## Ansible - Using Loops
-## Ansible - Using Handler
-## Ansible - Using Blocks
-## Ansible - Using Roles
-## Ansible - Using Vault
+## The following Topics are covered
+
+### Ansible Basic -Example with Apache
+### Ansible - Using Loops
+### Ansible - Using Handler
+### Ansible - Using Blocks
+### Ansible - Using Roles
+### Ansible - Using Vault
